@@ -1,0 +1,180 @@
+[
+  {
+    "kind": "heat",
+    "key": "heat:260000",
+    "areaCode": "260000",
+    "areaName": "京都府",
+    "prefName": "京都",
+    "level": 1,
+    "levelName": "熱中症警戒アラート",
+    "target1": {
+      "date": "2026/08/15",
+      "flag": 1
+    },
+    "target2": {
+      "date": "2026/08/16",
+      "flag": 0
+    },
+    "maxWbgt": 29,
+    "maxWbgtStation": "宮津",
+    "stations": [
+      {
+        "name": "宮津",
+        "wbgt": 29
+      },
+      {
+        "name": "舞鶴",
+        "wbgt": 29
+      },
+      {
+        "name": "福知山",
+        "wbgt": 28
+      },
+      {
+        "name": "間人",
+        "wbgt": 27
+      },
+      {
+        "name": "美山",
+        "wbgt": 27
+      },
+      {
+        "name": "園部",
+        "wbgt": 27
+      },
+      {
+        "name": "京都",
+        "wbgt": 27
+      },
+      {
+        "name": "京田辺",
+        "wbgt": 27
+      }
+    ],
+    "reportDate": "2026/08/15",
+    "reportTime": "17:00:00",
+    "reportDatetime": "2026-08-15T17:00:00+09:00",
+    "time": "2026-08-15T17:00:00+09:00",
+    "released": false
+  },
+  {
+    "kind": "heat",
+    "key": "heat:300000",
+    "areaCode": "300000",
+    "areaName": "和歌山県",
+    "prefName": "和歌山",
+    "level": 1,
+    "levelName": "熱中症警戒アラート",
+    "target1": {
+      "date": "2026/08/15",
+      "flag": 1
+    },
+    "target2": {
+      "date": "2026/08/16",
+      "flag": 1
+    },
+    "maxWbgt": 33,
+    "maxWbgtStation": "友ケ島",
+    "stations": [
+      {
+        "name": "友ケ島",
+        "wbgt": 33
+      },
+      {
+        "name": "かつらぎ",
+        "wbgt": 29
+      },
+      {
+        "name": "川辺",
+        "wbgt": 29
+      },
+      {
+        "name": "栗栖川",
+        "wbgt": 29
+      },
+      {
+        "name": "新宮",
+        "wbgt": 29
+      },
+      {
+        "name": "潮岬",
+        "wbgt": 29
+      },
+      {
+        "name": "清水",
+        "wbgt": 28
+      },
+      {
+        "name": "西川",
+        "wbgt": 28
+      },
+      {
+        "name": "和歌山",
+        "wbgt": 27
+      },
+      {
+        "name": "龍神",
+        "wbgt": 27
+      },
+      {
+        "name": "高野山",
+        "wbgt": 24
+      }
+    ],
+    "reportDate": "2026/08/15",
+    "reportTime": "17:00:00",
+    "reportDatetime": "2026-08-15T17:00:00+09:00",
+    "time": "2026-08-15T17:00:00+09:00",
+    "released": false
+  },
+  {
+    "kind": "heat",
+    "key": "heat:474000",
+    "areaCode": "474000",
+    "areaName": "八重山地方",
+    "prefName": "沖縄",
+    "level": 1,
+    "levelName": "熱中症警戒アラート",
+    "target1": {
+      "date": "2026/08/15",
+      "flag": 1
+    },
+    "target2": {
+      "date": "2026/08/16",
+      "flag": 1
+    },
+    "maxWbgt": 33,
+    "maxWbgtStation": "大原",
+    "stations": [
+      {
+        "name": "大原",
+        "wbgt": 33
+      },
+      {
+        "name": "波照間",
+        "wbgt": 33
+      },
+      {
+        "name": "伊原間",
+        "wbgt": 32
+      },
+      {
+        "name": "与那国島",
+        "wbgt": 32
+      },
+      {
+        "name": "西表島",
+        "wbgt": 32
+      },
+      {
+        "name": "石垣島",
+        "wbgt": 32
+      }
+    ],
+    "reportDate": "2026/08/15",
+    "reportTime": "17:00:00",
+    "reportDatetime": "2026-08-15T17:00:00+09:00",
+    "time": "2026-08-15T17:00:00+09:00",
+    "released": false
+  }
+]
