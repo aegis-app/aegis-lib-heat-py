@@ -3,7 +3,7 @@
 熱中症警戒アラート (環境省 WBGT 電子情報提供サービス) の取り込み
 ライブラリの Python 版。Node 版 `aegis-lib-heat` の移植で、外部の
 開発者が自分のプログラムへ解析処理を組み込めるよう、両言語で同じ
-挙動を提供する (二言語方針は `../SPLIT-PLAN.md` 参照)。
+挙動を提供する (二言語方針は `https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` 参照)。
 
 - 変換 (`convert`): アラート発表情報 CSV の構造化解釈と候補 URL の
   組み立て。構造の番人 (判断記録 37): 空テキスト・ReportDate メタ行の
